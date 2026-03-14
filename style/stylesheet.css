@@ -1,0 +1,669 @@
+
+/* --- CSS Reset ---
+
+From http://meyerweb.com/eric/tools/css/reset/ 2. v2.0 | 20110126
+License: none (public domain) 
+
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed,
+figure, figcaption, footer, header, hgroup,
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+
+article, aside, details, figcaption, figure,
+footer, header, hgroup, menu, nav, section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol, ul {
+  list-style: none;
+}
+
+blockquote, q {
+  quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+  content: '';
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/*
+  ========================================
+  Clearfix
+  ========================================
+*/
+
+.group:before,
+.group:after {
+  content: "";
+  display: table;
+}
+.group:after {
+  clear: both;
+}
+.group {
+  clear: both;
+  *zoom: 1;
+}
+
+/*
+  ========================================
+  Grid
+  ========================================
+*/
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+     -moz-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+.container,
+.grid {
+  margin: 0 auto;
+  max-width: 1024px;
+  padding-bottom: 40px;
+}
+.container {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.grid,
+.col-1-2 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+.col-1-2 {
+  display: inline-block;
+  vertical-align: top;
+}
+.col-1-2 {
+  width: 44%;
+}
+
+/*
+  ========================================
+  Blocks
+  ========================================
+*/
+
+/*
+  === Form ===
+*/ 
+
+body {
+	background-color: #1a1c20;
+	text-align: center;
+	position: relative;
+}
+
+form {
+  border: none;
+  background-color: transparent;
+  border-bottom: 2px solid rgba(255,255,255,.2);
+  margin: 0 auto 10px;
+  border-radius: 0;
+}
+
+.submit {
+  text-align: center;
+  display: block;
+  margin: auto;
+  margin-top: 20px;
+  margin-bottom: 70px;
+  padding: 10px;
+  width: 322px;
+  height: 90px;
+  border: 8px solid #4392d6;
+  color: #4392d6;
+  background-color: transparent;
+  font-size: 36px;
+  text-transform: uppercase;
+  letter-spacing: 7px;
+}
+
+.submit:hover {
+  background-color: #4392d6;
+  color: #1a1c20;
+  font-weight: 400;
+}
+
+input, textarea {
+  display: inline-block;
+  width: 94%;
+  margin: 20px;
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: left;
+  line-height: 1.6em;
+  color: #cbcbcb;
+  font-size:18px;
+  font-weight:200;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  border-radius: 2px;
+}
+
+/*
+  === Hero Footer ===
+*/ 
+
+
+.hero_footer {
+  margin-top: 60px;
+}
+
+.product_info {
+  display: inline-block;
+  float: left;
+  width: 20%;
+  height: 80px;
+  border: 4px solid #222;
+  color: #222;
+  clear: both;
+}
+
+.scroll {
+  display: inline-block;
+  width: 60%;
+  height: 100%;
+}
+
+.social_media_links {
+  display: inline-block;
+  width: 20%;
+  float: right;
+}
+
+.twitter {
+  width: 50%;
+  float: left;
+}
+
+.instagram {
+  width: 50%;
+  float: right;
+}
+
+/*
+  ========================================
+  Backgrounds
+  ========================================
+*/
+
+
+#section1 {
+  background: url('../img/section1.jpg') no-repeat center center; 
+  min-height: 100%;
+  min-height: 777px;
+  text-align: center;
+}
+
+#section2 {
+  background: url('../img/section2.png') no-repeat center center fixed;
+  background-position: fixed;
+  -webkit-overflow-scrolling: touch;
+  height: 100%;
+  min-height: 518px;
+}
+
+#section3 {
+  background: url('../img/section3.jpg') no-repeat center center scroll; 
+  height: 100%;
+  min-height: 777px;
+}
+
+#section4 {
+  background: url('../img/section4.jpg') no-repeat center center scroll; 
+  height: 100%;
+  min-height: 777px;
+}
+
+#section1, #section2, #section3, #section4 {
+  background-size: cover;
+  -webkit-background-size: cover;  
+  -moz-background-size: cover;  
+  -o-background-size: cover;
+}
+
+/* === Make sure that the background image don't cropped (behead) on screens with a 
+larger width then the background image itself, that is 1500px. === */
+
+@media all and (min-width: 1024px) {
+#section1 { 
+    background-attachment: fixed;
+  }
+}
+
+/* Postion the logo */
+
+#section1 #logo {
+	position: relative;
+	width: 480px;
+	height: 300px;
+	margin-top: 80px;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+}
+
+/* Postion the arrow under the logo */
+
+#heroArrow {
+	width: 80px;
+	height: 80px;
+	text-align: center;
+  clear: both;
+  opacity: 0.8;
+}
+
+/*
+  ========================================
+  Hover over effets
+  ========================================
+*/
+
+.twitter {
+  position:relative;
+  height:60px;
+  width:60px;
+  margin:0 auto;
+}
+
+.twitter img {
+  position:absolute;
+  left:0;
+  -webkit-transition: opacity 0.3s ease-in-out;
+  -moz-transition: opacity 0.3s ease-in-out;
+  -o-transition: opacity 0.3s ease-in-out;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.twitter img.top:hover {
+  opacity:0;
+}
+
+.instagram {
+  position:relative;
+  height:60px;
+  width:60px;
+  margin:0 auto;
+}
+
+.instagram img {
+  position:absolute;
+  left:0;
+  -webkit-transition: opacity 0.3s ease-in-out;
+  -moz-transition: opacity 0.3s ease-in-out;
+  -o-transition: opacity 0.3s ease-in-out;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.instagram img.top:hover {
+  opacity:0;
+}
+
+
+/*
+  ========================================
+  Typography
+  ========================================
+*/
+
+/*
+
+@font-face {
+    font-family: 'Mono Social Icons Font';
+    src: url('MonoSocialIconsFont-1.10.eot');
+    src: url('MonoSocialIconsFont-1.10.eot?#iefix') format('embedded-opentype'),
+         url('MonoSocialIconsFont-1.10.woff') format('woff'),
+         url('MonoSocialIconsFont-1.10.ttf') format('truetype'),
+         url('MonoSocialIconsFont-1.10.svg#MonoSocialIconsFont') format('svg');
+    src: url('MonoSocialIconsFont-1.10.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.symbol img, a.symbol img:before {
+ 
+
+    font-family: 'Mono Social Icons Font';
+
+    -webkit-text-rendering: optimizeLegibility;
+    -moz-text-rendering: optimizeLegibility;
+    -ms-text-rendering: optimizeLegibility;
+    -o-text-rendering: optimizeLegibility;
+    text-rendering: optimizeLegibility;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-font-smoothing: antialiased;
+    -ms-font-smoothing: antialiased;
+    -o-font-smoothing: antialiased;
+    font-smoothing: antialiased;
+    display: inline;
+    font-size: 60px;
+    color: #222222;
+   
+    transition-property: background, font-size;
+    
+    transition-duration: 200ms;
+    -webkit-transition-duration: 200ms;
+    -moz-transition-duration: 200ms;
+    -o-transition-duration: 200ms;
+    transition-duration: 200ms;
+    
+    transition-timing-function: linear;
+}
+
+a.symbol:before {
+    content: attr(title);
+}
+
+a.symbol:hover {
+  color: #fff;
+  font-size: 70px;
+}
+
+a.symbol:active {
+  color: #222222;
+}
+
+*/
+
+h1, h2, h3 {
+	font-family: Montserrat, Helvetica, Arial, sans-serif;
+	text-transform: uppercase;
+ 	font-size:2.5em;
+  font-weight:400;
+	text-align: center;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+h1 {
+  color: #f8f8f8;
+  letter-spacing: 16px;
+}
+
+h2, h3 {
+  color: #a3a3a3;
+}
+
+h2 {
+  letter-spacing: 8px;
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+h3 {
+	text-align: left;
+	letter-spacing: 6px;
+ 	font-size:1.5em;
+  margin: 0;
+  padding-top: 30px;
+  padding-bottom: 16px;
+}
+
+#section2 p:nth-child(4) {
+  padding-bottom: 60px;
+}
+
+p {
+	font-family: Helvetica, Arial, sans-serif;
+	text-align: left;
+	line-height: 1.5em;
+  letter-spacing: 1px;
+	color: #a3a3a3;
+ 	font-size:18px;
+  font-weight:100;
+  padding-bottom: 20px;
+  }
+
+blockquote p {
+ 	font-family: Helvetica, Arial, sans-serif;
+	text-align: left;
+	line-height: 1.5em;
+	color: #bdbdbd;
+ 	font-size:20px;
+  font-weight:220;
+  padding-bottom: 18px;
+ 	font-style: italic;
+  margin-left: 20px;
+ }
+
+footer p {
+	margin: 0;
+	font-family: Helvetica, Arial, sans-serif;
+	text-align: left;
+	line-height: 1.5em;
+	color: #909090;
+ 	font-size:16px;
+  font-weight:200;
+}
+
+p.error {
+  letter-spacing: 1px;
+  font-size:1.2em;
+  font-weight:300;
+  text-align: center;
+  margin: 2px;
+  color:#e84e40;
+  text-transform: uppercase;
+}
+
+p.sent {
+  letter-spacing: 1px;
+  font-size:1.2em;
+  font-weight:300;
+  text-align: center;
+  margin: 2px;
+  color:#4392d6;
+  text-transform: uppercase;
+}
+
+form {
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: left;
+  line-height: 1.5em;
+  color: #cbcbcb;
+  font-size:18px;
+  font-weight:200;
+}
+
+input {
+  color: #000;
+}
+
+.scroll {
+  display: inline;
+  text-align: center;
+  color: #222222;
+}
+
+.price {
+  width:40%;
+  height: 100%;
+  float: left;
+  border-right: 2px solid #222222;
+  clear: both;
+}
+
+.price_amount {
+  display: block;
+  font-family: Montserrat, Helvetica, Arial, sans-serif;
+  text-align: center;
+  text-transform: uppercase;
+  font-size:1.8em;
+  font-weight:900;
+  text-align: center;
+  padding-top: 0.5em;
+  clear: both;
+}
+
+.currency {
+  display: block;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 1em;
+  font-weight:400;
+}
+
+.size {
+  float: right;
+  width: 60%;
+  height: 50%;
+  text-align: center;
+  border-bottom: 2px solid #222222;
+  font-family: Helvetica, Arial, sans-serif;
+  padding-top: 0.7em;
+  text-align: center;
+  text-transform: uppercase;
+  font-size:1em;
+  font-weight:540;
+  text-align: center;
+}
+
+.size:hover {
+  float: right;
+  width: 60%;
+  height: 50%;
+  text-align: center;
+  border-bottom: 2px solid #222222;
+  font-family: Helvetica, Arial, sans-serif;
+  padding-top: 0.7em;
+  text-align: center;
+  text-transform: uppercase;
+  font-size:1em;
+  font-weight:540;
+  text-align: center;
+  color: #cbcbcb;
+  background-color: #222222;
+}
+
+.order {
+  float: right;
+  width: 60%;
+  height: 50%;
+  text-align: center;
+  font-family: Helvetica, Arial, sans-serif;
+  padding-top: 0.7em;
+  text-align: center;
+  text-transform: uppercase;
+  font-size:1em;
+  font-weight:540;
+  text-align: center;
+}
+
+.order:hover {
+  float: right;
+  width: 60%;
+  height: 50%;
+  text-align: center;
+  font-family: Helvetica, Arial, sans-serif;
+  padding-top: 0.7em;
+  text-align: center;
+  text-transform: uppercase;
+  font-size:1em;
+  font-weight:540;
+  text-align: center;
+  color: #cbcbcb;
+  background-color: #222222;
+}
+
+form p {
+  margin-left: 20px;
+  padding-bottom: 0px;
+}
+
+/*
+  ========================================
+  Lists and links
+  ========================================
+*/
+
+a {
+  text-decoration: none;
+}
+
+ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	text-align: left;
+}
+
+.About_us {
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: left;
+  line-height: 1.8em;
+  color: #909090;
+  font-size:16px;
+  font-weight:200;
+  margin: 0;
+}
+
+/* Not used any more, remove when certain
+
+li a {
+	font-family: Helvetica, Arial, sans-serif;
+	text-align: left;
+	line-height: 1.8em;
+	color: #a3a3a3;
+ 	font-size:16px;
+  font-weight:200;
+  margin: 0;
+}
+
+*/
+
+a:hover {
+	color: #c1c1c1;
+}
+
+/*
+  ========================================
+  Size Guide
+  ========================================
+*/
+
+#section4 img {
+  width: 24%;
+  height: 24%;
+	float:left;
+	margin-top: 60px;
+}
+
+
+
